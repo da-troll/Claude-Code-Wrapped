@@ -9,7 +9,7 @@
   ░╚════╝░╚══════╝╚═╝░░╚═╝░╚═════╝░╚═════╝░╚══════╝
 
             C O D E   W R A P P E D
-                   by Trollefsen
+              by Trollefsen Labs
 ```
 
 **Your year with Claude Code, Spotify Wrapped style.** ✨
