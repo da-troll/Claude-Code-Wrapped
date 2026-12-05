@@ -322,15 +322,6 @@ claude-wrapped
 - ✅ Doesn't pollute global Python packages
 - Requires `pipx` ([installation guide](https://pipx.pypa.io/stable/installation/))
 
-**Homebrew** (macOS/Linux package manager):
-```bash
-brew tap da-troll/claude-wrapped
-brew install claude-wrapped
-```
-- ✅ Native macOS/Linux package manager
-- ✅ Easy updates with `brew upgrade`
-- Tap repository: [homebrew-claude-wrapped](https://github.com/da-troll/homebrew-claude-wrapped)
-
 ### 🔧 Development Mode
 
 **From source** (for contributors):
